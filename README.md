@@ -2,6 +2,8 @@
 
 Un programa en **Python** con interfaz gráfica (Tkinter) que rota automáticamente tus **estados personalizados de Discord**, usando la API oficial y mostrando los **emojis (incluidos los animados)** en una tabla interactiva.
 
+<img width="802" height="644" alt="image" src="https://github.com/user-attachments/assets/c1682571-e9be-4cf3-b47e-5f67395e702a" />
+
 ## 🚀 Características
 
 - Interfaz moderna y compacta con **Tkinter**.  
@@ -41,7 +43,7 @@ Usa el ID del emoji (por ejemplo `1384100887533981726`):
 
 Desarrollado con ❤️ por **Kayy**  
 Discord: `@KayyFN`  
-GitHub: [[Kayy](https://github.com/KayyFN)](https://github.com/Kayy9961)
+GitHub: https://github.com/Kayy9961
 
 ## 🪪 Licencia
 
